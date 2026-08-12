@@ -2,6 +2,7 @@ import mysql.connector
 import hashlib
 import os
 from datetime import datetime
+# Load environment variables from .env file if it exists
 
 # MySQL Database Configuration
 DB_CONFIG = {
@@ -11,6 +12,7 @@ DB_CONFIG = {
     'database': os.getenv('DB_NAME', 'chandigarh_leave_system'),
     'port': int(os.getenv('DB_PORT', 3306))
 }
+# Load environment variables from .env file if it exists
 
 def hash_password(password):
     return hashlib.sha256(password.encode()).hexdigest()
