@@ -5,6 +5,7 @@ from datetime import datetime
 # Load environment variables from .env file if it exists
 
 # MySQL Database Configuration
+# this configuration can be set using environment variables or defaults will be used
 DB_CONFIG = {
     'host': os.getenv('DB_HOST', 'localhost'),
     'user': os.getenv('DB_USER', 'root'),
@@ -65,6 +66,7 @@ def create_database():
                 FOREIGN KEY (reviewed_by) REFERENCES users (id) ON DELETE SET NULL
             )
         ''')
+        # this table will store the leave applications submitted by users (teachers and students). It includes fields for leave type, start and end dates, reason, status, and review information.
         
         conn.commit()
         cursor.close()
