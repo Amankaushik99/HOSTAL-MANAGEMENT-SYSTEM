@@ -1,5 +1,5 @@
 # Database Configuration for Chandigarh University Leave Management System
-
+# this is a configuration file for the Chandigarh University Leave Management System. It contains settings for Flask and MySQL database connection.
 import os
 
 class Config:

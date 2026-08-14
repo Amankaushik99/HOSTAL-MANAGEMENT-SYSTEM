@@ -17,7 +17,7 @@ DB_CONFIG = {
 
 def hash_password(password):
     return hashlib.sha256(password.encode()).hexdigest()
-
+# this function hashes the password using SHA-256 for secure storage in the database.
 def create_database():
     """Create the database and tables"""
     try:
