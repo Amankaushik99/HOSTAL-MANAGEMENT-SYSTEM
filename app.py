@@ -3,6 +3,8 @@ import hashlib
 import os
 import sqlite3
 from datetime import datetime
+# Load environment variables from .env file if it exists
+#MYSQL Database Configuration
 
 # Try to import MySQL, fallback to SQLite if not available
 try:
