@@ -29,6 +29,9 @@ if USE_MYSQL:
     }
 
 def get_db_connection():
+    # Get database connection - MySQL or SQLite
+    # MySQL
+    
     """Get database connection - MySQL or SQLite"""
     if USE_MYSQL:
         try:
