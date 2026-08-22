@@ -31,8 +31,8 @@ if USE_MYSQL:
 def get_db_connection():
     # Get database connection - MySQL or SQLite
     # MySQL
-    
-    """Get database connection - MySQL or SQLite"""
+    # this is a MySQL connection
+    # it uses the mysql.connector module
     if USE_MYSQL:
         try:
             conn = mysql.connector.connect(**DB_CONFIG)
